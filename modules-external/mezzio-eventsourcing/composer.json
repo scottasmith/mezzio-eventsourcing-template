@@ -1,0 +1,30 @@
+{
+	"name": "ssmiff/mezzio-eventsourcing",
+	"description": "Mezzio Patch Level Event Sourcing Helpers",
+	"type": "library",
+	"version": "1.0",
+	"license": "BSD-2-Clause",
+	"require": {
+		"php": "^8.5",
+		"ext-pdo": "*",
+		"psr/container": "^2.0",
+		"psr/log": "^3.0",
+		"psr/simple-cache": "^3.0.0",
+		"doctrine/dbal": "^4.4",
+		"laminas/laminas-cli": "^1.15.0",
+		"laminas/laminas-diactoros": "^3.8",
+		"patchlevel/event-sourcing": "^3.19"
+	},
+	"autoload": {
+		"psr-4": {
+			"Ssmiff\\MezzioEventSourcing\\": "src/"
+		}
+	},
+	"extra": {
+		"laminas": {
+			"config-provider": "Ssmiff\\MezzioEventSourcing\\ConfigProvider",
+			"module": "Ssmiff\\MezzioEventSourcing"
+		}
+	},
+	"minimum-stability": "stable"
+}
